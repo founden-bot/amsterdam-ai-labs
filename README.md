@@ -51,4 +51,4 @@ The same list with the well-known names that are not labs here, and why: [eleven
 
 A lab is missing? Open an issue with a paper or open model from the last two years whose authors give Amsterdam as their place of work.
 
-Kept by [Eleven](https://eleven.founden.co), one room near Amsterdam Central for eleven people at the frontier of AI.
+Kept by [Eleven](https://eleven.founden.co), one room in Amsterdam for founders and scientists at the frontier of AI.
